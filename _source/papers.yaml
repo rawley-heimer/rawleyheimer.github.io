@@ -1247,30 +1247,27 @@
     source: SSRN
     url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5218602
   abstract: >-
-    Financial disputes are a widespread but understudied feature of consumer financial markets. Using
-    confidential data from the Consumer Financial Protection Bureau (CFPB), we analyze nearly two million
-    consumer complaints filed since 2014, which have led to an average payout of $1,470 per successful
-    complaint. The volume of complaints and total restitution have increased substantially over time,
-    suggesting significant scope for additional compensation. When understanding who secures restitution
-    — and why — we find little evidence that differences across firms systematically drive restitution
-    outcomes. Instead, product complexity and consumer engagement play key roles: consumers with higher
-    income and education (high-SES) are more likely to explicitly request refunds, claim fraud, and submit
-    supporting documentation, making firms more responsive. Leveraging previously unexamined CFPB monitoring
-    reviews, where the agency systematically screens company responses and issues confidential reports
-    highlighting deficiencies, we show that regulatory scrutiny increases restitution but disproportionately
-    benefits high-SES consumers, reinforcing individual-specific mechanisms. Our results highlight the
-    complementary nature of regulatory interventions and suggest that financial sophistication and self-advocacy
-    are critical determinants of consumer redress.
+    Firms make mistakes. We provide the first large-scale evidence on how financial firms’ routine
+    errors are corrected and why some consumers obtain monetary restitution while others do not. Our
+    evidence combines nearly two million consumer complaints, firms’ handling records, confidential
+    supervisory audits, and private warnings the CFPB sent to firms. Restitution depends far more on
+    financial product complexity and consumer self-advocacy than firm identity. Higher-income consumers
+    file better-supported claims and receive more restitution; warnings disproportionately benefit them.
+    A structural model estimates losses among denied claimants and nonfilers. Counterfactuals suggest
+    expanding awareness generates greater long-run gains than improving firms’ complaint handling.
   lead: >-
     Who gets money back after a complaint about a financial firm depends more on the consumer than on
     the firm.
   brief: >-
-    Using confidential Consumer Financial Protection Bureau (CFPB) data on nearly two million complaints
-    filed since 2014, the paper finds that successful complaints pay out $1,470 on average and that total
-    restitution has grown substantially over time. Differences across firms explain little; instead, higher-income
-    and more educated consumers are more likely to request refunds, allege fraud, and submit documentation,
-    and firms respond to them more. CFPB monitoring raises restitution but disproportionately benefits
-    these higher-socioeconomic-status consumers.
+    Financial firms make routine mistakes, and the paper shows how those mistakes get corrected. It combines
+    nearly two million consumer complaints with firms’ handling records, confidential supervisory audits,
+    and private warnings the Consumer Financial Protection Bureau (CFPB) sent to firms. Whether a consumer
+    gets money back depends far more on how complex the product is and how hard the consumer pushes than
+    on which firm is involved. Higher-income consumers file better-supported claims and receive more
+    restitution, and the CFPB’s warnings help them most. A structural model estimates what is lost by
+    consumers whose claims are denied and by those who never complain; counterfactuals suggest that making
+    consumers aware they can seek redress yields larger long-run gains than improving how firms handle
+    complaints.
   keywords: >-
     consumer complaints, CFPB, financial restitution, consumer redress, financial sophistication, regulatory
     supervision, consumer protection
@@ -1279,8 +1276,9 @@
   - consumer-credit-debt
   - legal-regulatory-institutions
   finding: >-
-    In CFPB complaint data, whether consumers get money back after complaining about a financial firm
-    depends more on who complains than on which firm is involved.
+    When financial firms make mistakes, whether consumers get money back depends more on product complexity
+    and consumer self-advocacy than on which firm is involved; raising awareness of redress does more
+    than improving firms’ complaint handling.
   glance:
     design:
     - - Question
@@ -1289,23 +1287,23 @@
       - Consumer complaints filed with the Consumer Financial Protection Bureau since 2014
     - - Data
       - >-
-        Confidential CFPB data on nearly two million complaints, including CFPB monitoring reviews of
-        company responses
+        Nearly two million consumer complaints, firms’ handling records, confidential supervisory audits,
+        and private CFPB warnings to firms
     - - Method
       - >-
-        Restitution outcomes across firms, products, and consumer characteristics; effects of CFPB monitoring
-        reviews
+        Restitution outcomes across firms, products, and consumers; effects of CFPB warnings; a structural
+        model of losses among denied claimants and nonfilers, with counterfactuals
     effects_title: Main findings
     numeric: false
     effects:
-    - - Average payout per successful complaint
-      - $1,470
-    - - Differences across firms
-      - Explain little of who gets restitution
-    - - Higher-income, more educated consumers
-      - More likely to request refunds, claim fraud, and document complaints
-    - - CFPB monitoring reviews
-      - Raise restitution, disproportionately for higher-income, more educated consumers
+    - - Firm identity
+      - Explains far less of who gets restitution than product complexity and consumer self-advocacy
+    - - Higher-income consumers
+      - File better-supported claims and receive more restitution
+    - - CFPB warnings to firms
+      - Disproportionately benefit higher-income consumers
+    - - Counterfactuals
+      - Expanding awareness yields greater long-run gains than improving firms’ complaint handling
   contributes:
   - consumer protection and redress
   - who benefits from complaint processes
@@ -1398,27 +1396,26 @@
     source: SSRN
     url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5331388
   abstract: >-
-    Rising differences in generational wealth and the economic effects of inheritances make it increasingly
-    important to understand individuals’ bequest motives. We document five novel empirical facts about
-    individuals’ preferences and expectations toward bequests using survey data spanning three decades.
-    (1) Households with heirs exhibit stronger bequest preferences. (2) Bequest motives follow a U-shaped
-    pattern over the life cycle. (3) The perceived importance of bequests rises sharply among the top
-    two deciles of the wealth distribution. (4) Stock owners, particularly those who experience high market
-    returns, report stronger bequest preferences. (5) Individuals systematically overestimate their bequests’
-    likelihood and size. These stylized facts provide new benchmarks for evaluating economic models and
-    suggest that alternatives to the static treatment of bequest motives may better reflect observed behavior.
-    Finally, we examine the implications of these findings for wealth accumulation and portfolio choice
-    within a canonical life-cycle model with precautionary savings.
+    Why do households save wealth they may never consume? Drawing on overlooked survey questions asked
+    for more than three decades, we document five novel facts about bequest preferences and
+    expectations. (1) Households with heirs report stronger motives; (2) preferences follow a U-shaped
+    age profile; (3) motives rise sharply among wealthy households; (4) stockholders, especially
+    following strong returns, report stronger motives; and (5) older households overestimate bequest
+    likelihood and size. Rather than infer bequest motives solely from accumulated wealth, we use stated
+    preferences to discipline heterogeneity in a life-cycle model. This approach better accounts for
+    upper-tail wealth and establishes bequest motives as a distinct household preference.
   lead: >-
     Bequest motives, a key ingredient in models of saving and the distribution of wealth, follow five
     robust empirical patterns.
   brief: >-
-    People with heirs care more about bequests; the importance of bequests follows a U-shape over the
-    life cycle; it rises sharply among the wealthiest fifth of households; stock owners, especially those
-    who have enjoyed high market returns, care more about bequests; and people systematically overestimate
-    how likely and how large their bequests will be. These facts give economic models new benchmarks and
-    suggest that bequest motives change over time rather than staying fixed. The paper also works through
-    what the facts imply for wealth accumulation and portfolio choice in a life-cycle model.
+    Why do households save wealth they may never spend? Using survey questions asked for more than three
+    decades, the paper shows that people with heirs care more about bequests; the importance of bequests
+    follows a U-shape with age; it rises sharply among wealthy households; stockholders, especially after
+    strong market returns, care more about bequests; and older households overestimate how likely and how
+    large their bequests will be. Rather than infer bequest motives only from the wealth people accumulate,
+    the paper uses these stated preferences to discipline differences across households in a life-cycle
+    model. That approach better explains wealth at the top of the distribution and establishes bequest
+    motives as a distinct household preference.
   keywords: >-
     saving, bequest motives, inheritances, intergenerational wealth, life-cycle model, wealth distribution,
     portfolio choice, subjective expectations
@@ -1426,16 +1423,17 @@
   - saving-retirement-inheritance
   - behavioral-finance-beliefs
   finding: >-
-    Bequest motives are stronger for people with heirs and the very wealthy, follow a U-shape over life,
-    and people overestimate the bequests they will leave.
+    Bequest motives are stronger for people with heirs and the wealthy, follow a U-shape over life, and
+    older households overestimate the bequests they will leave; stated preferences help a life-cycle model
+    explain wealth at the top.
   glance:
     design:
     - - Question
       - What do people’s preferences and expectations about leaving bequests look like?
     - - Data
-      - Survey data spanning three decades
+      - Overlooked survey questions on bequests asked for more than three decades
     - - Method
-      - Stylized facts, with implications examined in a life-cycle model with precautionary saving
+      - Stylized facts; stated preferences used to discipline heterogeneity in a life-cycle model
     effects_title: The five facts
     numeric: false
     effects:
@@ -1444,11 +1442,11 @@
     - - '2'
       - Bequest motives follow a U-shape over the life cycle
     - - '3'
-      - The importance of bequests rises sharply in the top two wealth deciles
+      - Bequest motives rise sharply among wealthy households
     - - '4'
       - Stock owners, especially after high returns, have stronger bequest preferences
     - - '5'
-      - People overestimate how likely and how large their bequests will be
+      - Older households overestimate how likely and how large their bequests will be
   contributes:
   - bequest motives in life-cycle models
   - late-life saving

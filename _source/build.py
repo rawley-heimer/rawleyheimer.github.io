@@ -34,6 +34,7 @@ NAV = [('Research', 'research.html'), ('Media', 'media.html'), ('Resources', 're
 papers = yaml.safe_load((SRC / 'papers.yaml').read_text(encoding='utf-8'))
 topics = yaml.safe_load((SRC / 'topics.yaml').read_text(encoding='utf-8'))
 home = yaml.safe_load((SRC / 'home.yaml').read_text(encoding='utf-8'))
+COAUTHOR_URLS = yaml.safe_load((SRC / 'coauthors.yaml').read_text(encoding='utf-8')) or {}
 papers.sort(key=lambda p: p['order'])
 T = {t['slug']: t for t in topics}
 PAPER = {p['slug']: p for p in papers}
@@ -47,6 +48,17 @@ def esc(s): return html.escape(str(s), quote=True)
 
 def names(lst):
     lst = list(lst)
+    if len(lst) <= 1: return ''.join(lst)
+    if len(lst) == 2: return f'{lst[0]} and {lst[1]}'
+    return ', '.join(lst[:-1]) + ', and ' + lst[-1]
+
+def person_link(n):
+    """A coauthor's name, linked to their webpage when coauthors.yaml lists one."""
+    u = COAUTHOR_URLS.get(n)
+    return f'<a class="person" href="{esc(u)}">{esc(n)}</a>' if u and n != ME else esc(n)
+
+def linked_names(lst):
+    lst = [person_link(n) for n in lst]
     if len(lst) <= 1: return ''.join(lst)
     if len(lst) == 2: return f'{lst[0]} and {lst[1]}'
     return ', '.join(lst[:-1]) + ', and ' + lst[-1]
@@ -121,7 +133,7 @@ def entry_lines(p):
     their own headings, so they get no outlet line (unless the draft is available on request)."""
     out = []
     co = coauthors(p)
-    if co: out.append(f'  <p class="entry-authors">With {esc(names(co))}</p>')
+    if co: out.append(f'  <p class="entry-authors">With {linked_names(co)}</p>')
     if p['kind'] == 'working':
         venue = 'Draft available on request' if p.get('request') else ''
     elif p['kind'] == 'guide':
@@ -356,7 +368,8 @@ def paper_ld(p, page_url):
               'unposted': 'Working paper (draft available on request)'}[p['status']]
     a = {'@context': 'https://schema.org', '@type': 'ScholarlyArticle', '@id': page_url + '#paper',
          'url': page_url, 'mainEntityOfPage': page_url, 'name': p['title'], 'headline': p['title'],
-         'author': [PERSON_REF if n == ME else {'@type': 'Person', 'name': n} for n in p['authors']],
+         'author': [PERSON_REF if n == ME else {'@type': 'Person', 'name': n, **({'url': COAUTHOR_URLS[n]} if n in COAUTHOR_URLS else {})}
+                    for n in p['authors']],
          'datePublished': str(p['date']), 'dateModified': UPDATED_ISO, 'creativeWorkStatus': status,
          'abstract': p['abstract'], 'description': p['lead'] + ' ' + p['brief'],
          'keywords': all_keywords(p), 'inLanguage': 'en',
@@ -404,7 +417,7 @@ def paper_page(p):
 <header class="title-block">
 <p class="journal-line">{venue_line(p)}</p>
 <h1 class="paper-title">{esc(p["title"])}</h1>
-<p class="paper-authors">{esc(names(p["authors"]))}</p>
+<p class="paper-authors">{linked_names(p["authors"])}</p>
 {f'<p class="paper-notes">{esc(". ".join(notes))}.</p>' if notes else ''}
 </header>
 <p class="abstract"><b>Abstract.</b> {esc(p["abstract"])}</p>
