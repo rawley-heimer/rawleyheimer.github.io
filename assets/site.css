@@ -56,8 +56,6 @@ main>p+p,.prose p+p{margin-top:.8rem}
 .entry-title a{text-decoration:underline;text-decoration-color:var(--rule);font-weight:500}
 .entry-title a:hover{text-decoration-color:var(--maroon)}
 .entry-authors{font-size:1rem;margin-top:.2rem}
-a.person{text-decoration:underline;text-decoration-color:var(--rule)}
-a.person:hover{color:var(--maroon);text-decoration-color:var(--maroon)}
 .entry-venue{font-size:1rem}
 .entry-authors+.entry-venue{margin-top:0}
 .entry-note{font-size:.9375rem;font-style:italic;color:var(--muted);margin-top:.1rem}
