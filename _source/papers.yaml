@@ -1600,17 +1600,19 @@
 - slug: brokerage-commissions-trading-volume
   order: 22
   bibkey: heimer2026brokerage
-  request: true
   title: 'Brokerage Commissions and Trading Volume: Lessons from the 20th Century'
   authors:
   - Valeria Fedyk
   - Rawley Z. Heimer
   kind: working
-  status: unposted
+  status: working
   year: '2026'
   date: 2026-08
   jel: G11, G12, G17
-  links: []
+  links:
+  - label: Working paper
+    source: SSRN
+    url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7697799
   abstract: >-
     We ask how brokerage commissions affect trading activity. Estimating this causal effect is difficult
     because commissions are typically endogenous to the market. We turn to the pre-1976 era, when the

@@ -507,7 +507,7 @@ BibTeX key: heimer2024reits
 ## Brokerage Commissions and Trading Volume: Lessons from the 20th Century
 
 Authors: Valeria Fedyk and Rawley Z. Heimer
-Status: Working paper, draft available on request
+Status: Working paper (2026)
 Page: https://rawleyheimer.com/papers/brokerage-commissions-trading-volume.html
 Topics: Retail investing and brokerage, Consumer protection and financial regulation
 
