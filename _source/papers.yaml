@@ -803,7 +803,7 @@
     brokerage.
   keywords: >-
     social finance, retail investors, retail trading, disposition effect, peer effects, social interaction,
-    social trading networks, retail traders, behavioral finance, myForexBook, social trading platform,
+    social trading networks, retail traders, behavioral finance, social trading platform,
     social media, online investor networks, retail forex trading
   topics:
   - social-media-finance
@@ -818,7 +818,7 @@
       - Does social interaction make investors more prone to the disposition effect?
     - - Setting
       - >-
-        myForexBook, an investment-specific online social network linked to members’ brokerage accounts
+        An investment-specific online social network linked to members’ brokerage accounts
     - - Data
       - Social network activity and trading records; data from a large discount brokerage
     - - Method
@@ -1122,7 +1122,7 @@
     itself reveals how rarely retail traders succeed.
   keywords: >-
     social transmission bias, retail investors, retail trading, social networks, active trading, retail
-    traders, peer effects, social transmission, investor communication, myForexBook, social trading platform,
+    traders, peer effects, social transmission, investor communication, social trading platform,
     social media, online investor networks, retail forex trading
   topics:
   - social-media-finance
@@ -1137,7 +1137,7 @@
       - How do active investing strategies spread through social networks?
     - - Data
       - >-
-        Messages and trades of about 3,100 retail foreign exchange traders on myForexBook, a social trading
+        Messages and trades of about 3,100 retail foreign exchange traders on a social trading
         platform linked to members’ brokerage accounts
     - - Method
       - Staggered entry of brokerages into partnerships with the social networking platform

@@ -242,13 +242,13 @@ Contributes to research on: peer effects in financial decisions, social finance,
 Abstract: Social interaction contributes to some traders’ disposition effect. New data from an investment-specific social network linked to individual-level trading records builds evidence of this connection. To credibly estimate causal peer effects, I exploit the staggered entry of retail brokerages into partnerships with the social trading web platform and compare trader activity before and after exposure to these new social conditions. Access to the social network nearly doubles the magnitude of a trader’s disposition effect. Traders connected in the network develop correlated levels of the disposition effect, a finding that can be replicated using workhorse data from a large discount brokerage.
 
 - Question: Does social interaction make investors more prone to the disposition effect?
-- Setting: myForexBook, an investment-specific online social network linked to members’ brokerage accounts
+- Setting: An investment-specific online social network linked to members’ brokerage accounts
 - Data: Social network activity and trading records; data from a large discount brokerage
 - Method: Staggered entry of retail brokerages into partnerships with the social trading platform
 - Disposition effect after network access: Nearly doubles
 - Traders connected in the network: Develop correlated levels of the bias
 
-Keywords: social finance, retail investors, retail trading, disposition effect, peer effects, social interaction, social trading networks, retail traders, behavioral finance, myForexBook, social trading platform, social media, online investor networks, retail forex trading
+Keywords: social finance, retail investors, retail trading, disposition effect, peer effects, social interaction, social trading networks, retail traders, behavioral finance, social trading platform, social media, online investor networks, retail forex trading
 
 BibTeX key: heimer2016peer
 
@@ -346,13 +346,13 @@ Contributes to research on: social transmission bias, peer effects in investing,
 Abstract: This paper shows how active investing strategies propagate through social connections in a network of retail traders, using a new database of social activity linked to individual-level trading records. A trader’s good short-term performance causes them to contact others. A trader’s activity increases when peers perform well and increase communication. We use the staggered entry of brokerages into partnerships with the social networking platform, which is a necessary precursor for traders to access the network, to argue these effects are causal. This pattern of communication supports active trading, even though the network reveals the low success rate of retail traders.
 
 - Question: How do active investing strategies spread through social networks?
-- Data: Messages and trades of about 3,100 retail foreign exchange traders on myForexBook, a social trading platform linked to members’ brokerage accounts
+- Data: Messages and trades of about 3,100 retail foreign exchange traders on a social trading platform linked to members’ brokerage accounts
 - Method: Staggered entry of brokerages into partnerships with the social networking platform
 - After a peer’s strong short-term performance: The trader trades more, about 20% more trades per week
 - After a peer’s losses: No change; losses go undiscussed
 - Net effect: Communication supports active trading despite low success rates
 
-Keywords: social transmission bias, retail investors, retail trading, social networks, active trading, retail traders, peer effects, social transmission, investor communication, myForexBook, social trading platform, social media, online investor networks, retail forex trading
+Keywords: social transmission bias, retail investors, retail trading, social networks, active trading, retail traders, peer effects, social transmission, investor communication, social trading platform, social media, online investor networks, retail forex trading
 
 BibTeX key: heimer2015facebook
 
