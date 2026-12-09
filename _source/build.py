@@ -478,7 +478,7 @@ def topic_page(t):
 def research_page():
     body = f'''<main id="main" class="wrap">
 <h1 class="page-title" style="margin-top:2.75rem">Research</h1>
-<p class="intro">My research spans household finance, behavioral economics, consumer credit, and financial institutions. I view myself as a liaison between theory and data. I use high-quality microeconomic data, such as credit bureau records, brokerage accounts, and administrative datasets, to test the predictions of economic models, to establish the facts that new models need to explain, and to study how individuals and institutions make financial decisions and what the consequences are for welfare and policy.</p>
+<p class="intro">My research spans household finance, behavioral economics, consumer credit, and financial institutions, and it serves as a liaison between theory and data. I use high-quality microeconomic data, such as credit bureau records, brokerage accounts, and administrative datasets, to test the predictions of economic models, to establish the facts that new models need to explain, and to study how individuals and institutions make financial decisions and what the consequences are for welfare and policy.</p>
 <h2 class="sec">Research topics</h2>
 {contents(0)}
 {grouped(papers, 0)}
